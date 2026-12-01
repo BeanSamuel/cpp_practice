@@ -1,15 +1,15 @@
 {
   "repo": "BeanSamuel/cpp_practice",
-  "generatedAt": "2026-11-19",
+  "generatedAt": "2026-12-01",
   "totals": {
-    "headline": 590,
-    "problems": 598,
-    "cppFiles": 612,
+    "headline": 600,
+    "problems": 602,
+    "cppFiles": 616,
     "templates": 14,
-    "commits": 676,
+    "commits": 682,
     "sourceCount": 8,
     "firstDate": "2025-04-20",
-    "activeDays": 168,
+    "activeDays": 169,
     "currentStreak": 1,
     "longestStreak": 12
   },
@@ -18,7 +18,7 @@
       "key": "zerojudge",
       "emoji": "🏯",
       "name": "ZeroJudge",
-      "count": 225,
+      "count": 229,
       "blurb": "Taiwan's finest gauntlet of WA verdicts",
       "url": "https://zerojudge.tw/"
     },
@@ -300,9 +300,50 @@
     "2026-11-03": 3,
     "2026-11-04": 1,
     "2026-11-05": 7,
-    "2026-11-19": 4
+    "2026-11-19": 4,
+    "2026-12-01": 4
   },
   "recent": [
+    {
+      "date": "2026-12-01",
+      "sha": "017b6a7",
+      "source": "zerojudge",
+      "sourceName": "ZeroJudge",
+      "emoji": "🏯",
+      "category": "ZeroJudge",
+      "problem": "t295",
+      "path": "zerojudge/t295.cpp"
+    },
+    {
+      "date": "2026-12-01",
+      "sha": "42ef7e3",
+      "source": "zerojudge",
+      "sourceName": "ZeroJudge",
+      "emoji": "🏯",
+      "category": "ZeroJudge",
+      "problem": "t355",
+      "path": "zerojudge/t355.cpp"
+    },
+    {
+      "date": "2026-12-01",
+      "sha": "35bb0e8",
+      "source": "zerojudge",
+      "sourceName": "ZeroJudge",
+      "emoji": "🏯",
+      "category": "ZeroJudge",
+      "problem": "t354",
+      "path": "zerojudge/t354.cpp"
+    },
+    {
+      "date": "2026-12-01",
+      "sha": "01eb35e",
+      "source": "zerojudge",
+      "sourceName": "ZeroJudge",
+      "emoji": "🏯",
+      "category": "ZeroJudge",
+      "problem": "t293",
+      "path": "zerojudge/t293.cpp"
+    },
     {
       "date": "2026-11-19",
       "sha": "1b5acec",
@@ -502,46 +543,6 @@
       "category": "ZeroJudge",
       "problem": "s623",
       "path": "zerojudge/s623.cpp"
-    },
-    {
-      "date": "2026-10-25",
-      "sha": "e28a617",
-      "source": "zerojudge",
-      "sourceName": "ZeroJudge",
-      "emoji": "🏯",
-      "category": "ZeroJudge",
-      "problem": "s609",
-      "path": "zerojudge/s609.cpp"
-    },
-    {
-      "date": "2026-10-24",
-      "sha": "a755e38",
-      "source": "cses",
-      "sourceName": "CSES",
-      "emoji": "🇫🇮",
-      "category": "Dynamic Programming",
-      "problem": "Removal_Game",
-      "path": "CSES/Dynamic_Programming/Removal_Game.cpp"
-    },
-    {
-      "date": "2026-10-24",
-      "sha": "838c872",
-      "source": "cses",
-      "sourceName": "CSES",
-      "emoji": "🇫🇮",
-      "category": "Dynamic Programming",
-      "problem": "Minimal_Grid_Path",
-      "path": "CSES/Dynamic_Programming/Minimal_Grid_Path.cpp"
-    },
-    {
-      "date": "2026-10-18",
-      "sha": "0470af5",
-      "source": "zerojudge",
-      "sourceName": "ZeroJudge",
-      "emoji": "🏯",
-      "category": "ZeroJudge",
-      "problem": "t155",
-      "path": "zerojudge/t155.cpp"
     }
   ]
 }
