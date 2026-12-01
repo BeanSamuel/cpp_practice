@@ -73,18 +73,24 @@ template<class... T> void dbg(T...x) {
 #endif
 
 void solve(){
-    int n; ll m; cin>>n>>m;
+    int n, p; ll m; cin>>n>>p>>m;
     vec<ll> t(n), k(n), y(n);
     for(int i=0;i<n;i++) {
         cin>>t[i]>>k[i]>>y[i];
     }
     auto calc = [&](ll x) -> ll {
-        ll ret = 0LL;
+        vec<ll> v;
         for(int i=0;i<n;i++) {
-            ll tmp = x;
-            ret += k[i]*(tmp/(t[i]*k[i]+y[i]));
+            ll tmp = x,sum = 0LL;
+            sum += k[i]*(tmp/(t[i]*k[i]+y[i]));
             tmp %=(t[i]*k[i]+y[i]);
-            ret += min(tmp, t[i]*k[i])/t[i];
+            sum += min(tmp, t[i]*k[i])/t[i];
+            v.EB(sum);
+        }
+        sort(rall(v));
+        ll ret = 0LL;
+        for(int i=0;i<p;i++) {
+            ret += v[i];
         }
         return ret;
     };
